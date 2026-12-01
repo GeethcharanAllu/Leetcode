@@ -139,4 +139,8 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/GeethcharanAllu/Leetcode/tree/master/0141-linked-list-cycle) |
+## Math
+|  |
+| ------- |
+| [0263-ugly-number](https://github.com/GeethcharanAllu/Leetcode/tree/master/0263-ugly-number) |
 <!---LeetCode Topics End-->
