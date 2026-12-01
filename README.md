@@ -20,6 +20,7 @@
 | [0001-two-sum](https://github.com/GeethcharanAllu/Leetcode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/GeethcharanAllu/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0141-linked-list-cycle](https://github.com/GeethcharanAllu/Leetcode/tree/master/0141-linked-list-cycle) |
+| [0264-ugly-number-ii](https://github.com/GeethcharanAllu/Leetcode/tree/master/0264-ugly-number-ii) |
 | [0496-next-greater-element-i](https://github.com/GeethcharanAllu/Leetcode/tree/master/0496-next-greater-element-i) |
 ## String
 |  |
@@ -104,6 +105,7 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/GeethcharanAllu/Leetcode/tree/master/0239-sliding-window-maximum) |
+| [0264-ugly-number-ii](https://github.com/GeethcharanAllu/Leetcode/tree/master/0264-ugly-number-ii) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -143,4 +145,9 @@
 |  |
 | ------- |
 | [0263-ugly-number](https://github.com/GeethcharanAllu/Leetcode/tree/master/0263-ugly-number) |
+| [0264-ugly-number-ii](https://github.com/GeethcharanAllu/Leetcode/tree/master/0264-ugly-number-ii) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0264-ugly-number-ii](https://github.com/GeethcharanAllu/Leetcode/tree/master/0264-ugly-number-ii) |
 <!---LeetCode Topics End-->
