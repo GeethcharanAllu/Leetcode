@@ -12,6 +12,7 @@
 | [0622-design-circular-queue](https://github.com/GeethcharanAllu/Leetcode/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/GeethcharanAllu/Leetcode/tree/master/0641-design-circular-deque) |
 | [0682-baseball-game](https://github.com/GeethcharanAllu/Leetcode/tree/master/0682-baseball-game) |
+| [0877-stone-game](https://github.com/GeethcharanAllu/Leetcode/tree/master/0877-stone-game) |
 | [1598-crawler-log-folder](https://github.com/GeethcharanAllu/Leetcode/tree/master/1598-crawler-log-folder) |
 | [1991-find-the-middle-index-in-array](https://github.com/GeethcharanAllu/Leetcode/tree/master/1991-find-the-middle-index-in-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/GeethcharanAllu/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
@@ -147,12 +148,26 @@
 | ------- |
 | [0263-ugly-number](https://github.com/GeethcharanAllu/Leetcode/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/GeethcharanAllu/Leetcode/tree/master/0264-ugly-number-ii) |
+| [0877-stone-game](https://github.com/GeethcharanAllu/Leetcode/tree/master/0877-stone-game) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0264-ugly-number-ii](https://github.com/GeethcharanAllu/Leetcode/tree/master/0264-ugly-number-ii) |
+| [0877-stone-game](https://github.com/GeethcharanAllu/Leetcode/tree/master/0877-stone-game) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0136-single-number](https://github.com/GeethcharanAllu/Leetcode/tree/master/0136-single-number) |
+## Minimax
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/GeethcharanAllu/Leetcode/tree/master/0877-stone-game) |
+## Game Theory
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/GeethcharanAllu/Leetcode/tree/master/0877-stone-game) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/GeethcharanAllu/Leetcode/tree/master/0877-stone-game) |
 <!---LeetCode Topics End-->
