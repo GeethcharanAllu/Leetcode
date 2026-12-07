@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/GeethcharanAllu/Leetcode/tree/master/0001-two-sum) |
+| [0136-single-number](https://github.com/GeethcharanAllu/Leetcode/tree/master/0136-single-number) |
 | [0239-sliding-window-maximum](https://github.com/GeethcharanAllu/Leetcode/tree/master/0239-sliding-window-maximum) |
 | [0485-max-consecutive-ones](https://github.com/GeethcharanAllu/Leetcode/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/GeethcharanAllu/Leetcode/tree/master/0496-next-greater-element-i) |
@@ -150,4 +151,8 @@
 |  |
 | ------- |
 | [0264-ugly-number-ii](https://github.com/GeethcharanAllu/Leetcode/tree/master/0264-ugly-number-ii) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/GeethcharanAllu/Leetcode/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
