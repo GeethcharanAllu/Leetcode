@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/GeethcharanAllu/Leetcode/tree/master/0001-two-sum) |
+| [0078-subsets](https://github.com/GeethcharanAllu/Leetcode/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/GeethcharanAllu/Leetcode/tree/master/0136-single-number) |
 | [0239-sliding-window-maximum](https://github.com/GeethcharanAllu/Leetcode/tree/master/0239-sliding-window-maximum) |
 | [0485-max-consecutive-ones](https://github.com/GeethcharanAllu/Leetcode/tree/master/0485-max-consecutive-ones) |
@@ -157,6 +158,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/GeethcharanAllu/Leetcode/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/GeethcharanAllu/Leetcode/tree/master/0136-single-number) |
 ## Minimax
 |  |
@@ -170,4 +172,8 @@
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/GeethcharanAllu/Leetcode/tree/master/0877-stone-game) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/GeethcharanAllu/Leetcode/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
