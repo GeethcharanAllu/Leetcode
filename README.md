@@ -128,6 +128,7 @@
 | ------- |
 | [0203-remove-linked-list-elements](https://github.com/GeethcharanAllu/Leetcode/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/GeethcharanAllu/Leetcode/tree/master/0206-reverse-linked-list) |
+| [0779-k-th-symbol-in-grammar](https://github.com/GeethcharanAllu/Leetcode/tree/master/0779-k-th-symbol-in-grammar) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -149,6 +150,7 @@
 | ------- |
 | [0263-ugly-number](https://github.com/GeethcharanAllu/Leetcode/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/GeethcharanAllu/Leetcode/tree/master/0264-ugly-number-ii) |
+| [0779-k-th-symbol-in-grammar](https://github.com/GeethcharanAllu/Leetcode/tree/master/0779-k-th-symbol-in-grammar) |
 | [0877-stone-game](https://github.com/GeethcharanAllu/Leetcode/tree/master/0877-stone-game) |
 ## Dynamic Programming
 |  |
@@ -160,6 +162,7 @@
 | ------- |
 | [0078-subsets](https://github.com/GeethcharanAllu/Leetcode/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/GeethcharanAllu/Leetcode/tree/master/0136-single-number) |
+| [0779-k-th-symbol-in-grammar](https://github.com/GeethcharanAllu/Leetcode/tree/master/0779-k-th-symbol-in-grammar) |
 ## Minimax
 |  |
 | ------- |
